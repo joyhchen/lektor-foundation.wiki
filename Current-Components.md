@@ -1,4 +1,4 @@
-#### Accordion
+### Accordion
 *flowblocks/accordion.ini | templates/blocks/accordion.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/accordion.html)*
 
 The accordion has two fields:
@@ -12,7 +12,7 @@ Each item has three fields:
 - open: *boolean* - If true, the item's pane will be open on load.
 - content: *markdown* - The actual accordion content inside
  
-#### Slider
+### Slider
 *flowblocks/slider.ini | templates/blocks/slider.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/slider.html)*
 
 This slider has three fields:
@@ -20,7 +20,7 @@ This slider has three fields:
 - end: *integer* - The end point of the slider
 - vertical: *boolean* - If true, slider will be vertical.
 
-#### Callout
+### Callout
 *flowblocks/callout.ini | templates/blocks/callout.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/callout.html)*
 
 This is a simple callout with three fields:
@@ -28,7 +28,7 @@ This is a simple callout with three fields:
 - class: *string* - For any CSS classes you want to add
 - closable: *boolean* - If true, callout will be closable.
 
-#### Table
+### Table
 *flowblocks/table.ini | templates/blocks/table.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/table.html)*
 
 This component has six fields:
@@ -39,7 +39,7 @@ This component has six fields:
 - headings: *flow* - For your table headings - the # of headings should match the # of items in each row
 - rows: *flow* - For your rows below the headings - the flow block field inside of rows is table-item (flowblocks/table-item.ini). The only field in table-item is a content markdown field. 
 
-#### MD Section
+### MD Section
 *flowblocks/md-section.ini | templates/blocks/md-section.html*
 
 This is a section for markdown text with an optional CSS class field. 
