@@ -1,49 +1,11 @@
 Welcome to the lektor-foundation wiki! Here you'll find information on the theme and how to use it. 
 
-### Current Components
+This is a Zurb Foundation 6 (http://foundation.zurb.com/sites/docs/) theme for the Lektor static content management system (http://getlektor.com). To get started, download the theme, navigate to the location where you downloaded the theme, and run "lektor server" to preview the theme.
 
-#### Accordion
-*flowblocks/accordion.ini | templates/blocks/accordion.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/accordion.html)*
+### Things to Note
 
-The accordion has two fields:
-- all_closed: *boolean* - If true, all accordion panes will be closed.
-- items: *flow* - The list of accordion item blocks
+If you use this theme, you don't have to run "lektor quickstart" because this theme is already a Lektor project itself. Head into the "site.lektorproject" file and make sure you change the name of the project. You can also choose to change the "site.lektorproject" file name to something like "mysite.lektorproject" as long as you keep the ".lektorproject" ending. 
 
-##### Accordion Items
+### Templates
 
-Each item has three fields:
-- title: *string* - What appears on the accordion preview tab
-- open: *boolean* - If true, the item's pane will be open on load.
-- content: *markdown* - The actual accordion content inside
- 
-#### Slider
-*flowblocks/slider.ini | templates/blocks/slider.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/slider.html)*
-
-This slider has three fields:
-- start: *integer* - The start point of the slider
-- end: *integer* - The end point of the slider
-- vertical: *boolean* - If true, slider will be vertical.
-
-#### Callout
-*flowblocks/callout.ini | templates/blocks/callout.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/callout.html)*
-
-This is a simple callout with three fields:
-- content: *markdown* - What goes inside of the callout
-- class: *string* - For any CSS classes you want to add
-- closable: *boolean* - If true, callout will be closable.
-
-#### Table
-*flowblocks/table.ini | templates/blocks/table.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/table.html)*
-
-This component has six fields:
-- hover: *boolean* - If true, rows will be darkened on hover.
-- stack: *boolean* - If true, the table will be stacked on small screens.
-- scroll: *boolean* - If true, the table will have horizontal scrolling to accommodate more content.
-- class: *string* - For any CSS classes you want to add
-- headings: *flow* - For your table headings - the # of headings should match the # of items in each row
-- rows: *flow* - For your rows below the headings - the flow block field inside of rows is table-item (flowblocks/table-item.ini). The only field in table-item is a content markdown field. 
-
-#### MD Section
-*flowblocks/md-section.ini | templates/blocks/md-section.html*
-
-This is a section for markdown text with an optional CSS class field. 
+The main layout file was edited to provide a base, but there isn't much to be seen in this section right now. However, in the future, I plan on adding a couple base page templates. My main focus currently is adding Foundation components as flow blocks.
