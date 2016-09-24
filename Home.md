@@ -9,3 +9,11 @@ If you use this theme, you don't have to run "lektor quickstart" because this th
 ### Templates
 
 The main layout file was edited to provide a base, but there isn't much to be seen in this section right now. However, in the future, I plan on adding a couple base page templates. My main focus currently is adding Foundation components as flow blocks.
+
+### site.lektorproject
+
+The theme comes with my HTML minimization plugin straight out of the box, but if you would like to remove it, simply delete the line that says
+
+> lektor-htmlmin = 0.2
+
+You can also add packages (plugins) by specifying the name and version of the plugin you are interested in under the [packages] heading. 
