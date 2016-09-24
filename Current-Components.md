@@ -23,6 +23,11 @@ This is a simple callout with three fields:
 ### Modal/Reveal
 *flowblocks/modal.ini | templates/blocks/modal.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/reveal.html)*
 
+The modal flow block has three fields:
+- link: *string* - The text of the link (i.e. "Click this button to reveal a modal!")
+- class: *string* - For any CSS classes you want to add
+- content: *flow* - Content inside the actual modal
+
 ### Progress Bar
 *flowblocks/progress-bar.ini | templates/blocks/progress-bar.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/progress-bar.html)*
 
@@ -53,6 +58,16 @@ This component has six fields:
 ### Tabs
 *flowblocks/tabs.ini | templates/blocks/tabs.html | [Foundation Docs Page](http://foundation.zurb.com/sites/docs/tabs.html)*
 
+The tabs block has one field:
+- tabs: *flow* - a block to hold all your tab items
+
+### Tab Items
+*flowblocks/tabs-item.ini*
+
+Tab items have three fields:
+- title: *string* - The title of the tab (i.e. "Tab 1")
+- active: *boolean* - If true, tab will open on load
+- content: *markdown* - Content inside the tab
 
 ### MD Section
 *flowblocks/md-section.ini | templates/blocks/md-section.html*
