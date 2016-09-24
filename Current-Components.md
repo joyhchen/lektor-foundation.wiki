@@ -61,7 +61,7 @@ This component has six fields:
 The tabs block has one field:
 - tabs: *flow* - a block to hold all your tab items
 
-### Tab Items
+##### Tab Items
 *flowblocks/tabs-item.ini*
 
 Tab items have three fields:
