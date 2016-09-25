@@ -73,3 +73,8 @@ Tab items have three fields:
 *flowblocks/md-section.ini | templates/blocks/md-section.html*
 
 This is a section for markdown text with an optional CSS class field. 
+
+### Image
+*flowblocks/select-image.ini | templates/blocks/select-image.html*
+
+This an image block that allows you to select an image from your attachments to display. It also includes a field for adding CSS classes (i.e. "center-image").
