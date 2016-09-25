@@ -2,6 +2,8 @@ Welcome to the lektor-foundation wiki! Here you'll find information on the theme
 
 This is a Zurb Foundation 6 (http://foundation.zurb.com/sites/docs/) theme for the Lektor static content management system (http://getlektor.com). To get started, download the theme, navigate to the location where you downloaded the theme, and run "lektor server" to preview the theme.
 
+Demo: http://joyyy.xyz/foundation/
+
 ### Things to Note
 
 If you use this theme, you don't have to run "lektor quickstart" because this theme is already a Lektor project itself. Head into the "site.lektorproject" file and make sure you change the name of the project. You can also choose to change the "site.lektorproject" file name to something like "mysite.lektorproject" as long as you keep the ".lektorproject" ending. 
