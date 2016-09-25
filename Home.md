@@ -12,7 +12,7 @@ The main layout file was edited to provide a base, but there isn't much to be se
 
 ### site.lektorproject
 
-The theme comes with my HTML minimization plugin straight out of the box, but if you would like to remove it, simply delete the line that says
+The theme comes with an HTML minimization plugin straight out of the box, but if you would like to remove it, simply delete the line that says
 
 > lektor-htmlmin = 0.2
 
